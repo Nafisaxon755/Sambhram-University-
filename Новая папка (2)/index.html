@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="main-wrapper">
+      <aside>
+        <div class="menu-title">Bo‘limlar</div>
+
+        <a href="#" class="nav-btn">
+          <i class="ri-team-line"></i> Talabalar ro‘yxati
+        </a>
+        <a href="#" class="nav-btn"><i class="ri-medal-line"></i> Grantlar</a>
+        <a href="#" class="nav-btn">
+          <i class="ri-user-3-line"></i> O‘qituvchilar
+        </a>
+        <a href="#" class="nav-btn">
+          <i class="ri-bank-card-line"></i> To‘lovlar
+        </a>
+        <a href="#" class="nav-btn">
+          <i class="ri-book-2-line"></i> Kutubxona
+        </a>
+        <a href="#" class="nav-btn"><i class="ri-bar-chart-line"></i> Fon</a>
+        <a href="#" class="nav-btn"><i class="ri-group-line"></i> Gurux</a>
+        <a href="#" class="nav-btn"><i class="ri-door-open-line"></i> Qabul</a>
+        <a href="#" class="nav-btn">
+          <i class="ri-home-gear-line"></i> Yotoxona
+        </a>
+        <a href="#" class="nav-btn">
+          <i class="ri-archive-line"></i> Inventar
+        </a>
+        <a href="#" class="nav-btn">
+          <i class="ri-newspaper-line"></i> Yangiliklar
+        </a>
+        <a href="#" class="nav-btn">
+          <i class="ri-community-line"></i> Fakultet
+        </a>
+      </aside>
+      <main>
+        <section>
+          <div>
+            <h1>Talabalar</h1>
+            <div style="display: flex">
+              <div class="search">
+                <i class="search__icon ri-search-line"></i>
+                <input
+                  onkeyup="findUser()"
+                  id="search-input"
+                  class="search__input"
+                  type="text"
+                  placeholder="Search..."
+                />
+              </div>
+              <select name="filter" id="filter">
+                <option value="name">name</option>
+              </select>
+              <button onclick="addStudent()">Add+</button>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Full Name</th>
+                <th>Reg. Num.</th>
+                <th>Phone</th>
+                <th>Holati</th>
+                <th>GPA</th>
+                <th>Kurs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Ариана Мирзаева</td>
+                <td>2025-001</td>
+                <td class="phone">+998 71 200 10 01</td>
+                <td>Активен</td>
+                <td class="gpa">3.92</td>
+                <td class="kurs">3</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Шахзода Рахимова</td>
+                <td>2025-002</td>
+                <td class="phone">+998 71 200 10 02</td>
+                <td>Активен</td>
+                <td class="gpa">3.58</td>
+                <td class="kurs">2</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Ильяс Хамидов</td>
+                <td>2024-118</td>
+                <td class="phone">+998 71 200 10 03</td>
+                <td>Активен</td>
+                <td class="gpa">3.21</td>
+                <td class="kurs">4</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Мария Гусейнова</td>
+                <td>2025-017</td>
+                <td class="phone">+998 99 300 20 04</td>
+                <td>Активен</td>
+                <td class="gpa">3.75</td>
+                <td class="kurs">1</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Даврон Юнусов</td>
+                <td>2023-045</td>
+                <td class="phone">+998 90 123 45 05</td>
+                <td>Выпускник</td>
+                <td class="gpa">3.40</td>
+                <td class="kurs">4</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>София Ибрагимова</td>
+                <td>2025-030</td>
+                <td class="phone">+998 71 200 10 06</td>
+                <td>Активен</td>
+                <td class="gpa">3.88</td>
+                <td class="kurs">2</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Олимжон Каримов</td>
+                <td>2024-089</td>
+                <td class="phone">+998 71 200 10 07</td>
+                <td>Отчислен</td>
+                <td class="gpa">2.10</td>
+                <td class="kurs">3</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Нигина Сатторова</td>
+                <td>2025-056</td>
+                <td class="phone">+998 99 300 20 08</td>
+                <td>Активен</td>
+                <td class="gpa">3.67</td>
+                <td class="kurs">1</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Руслан Мирзоев</td>
+                <td>2022-210</td>
+                <td class="phone">+998 90 987 65 09</td>
+                <td>Активен</td>
+                <td class="gpa">3.05</td>
+                <td class="kurs">4</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>Лайла Ахмедова</td>
+                <td>2025-099</td>
+                <td class="phone">+998 71 555 55 10</td>
+                <td>Активен</td>
+                <td class="gpa">3.99</td>
+                <td class="kurs">2</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="form__wrapper" id="studentFormOverlay">
+            <form onsubmit="addStudent(event)">
+              <button type="button" class="close-btn" onclick="closeForm()">
+                ×
+              </button>
+              <div class="input__wrapper">
+                <input
+                  id="idInput"
+                  name="id"
+                  class="input"
+                  type="number"
+                  placeholder="ID"
+                  required
+                />
+                <i class="icons ri-hashtag"></i>
+              </div>
+              <div class="input__wrapper">
+                <input
+                  id="fullNameInput"
+                  name="fullName"
+                  class="input"
+                  type="text"
+                  placeholder="Full Name"
+                  required
+                />
+                <i class="icons ri-user-line"></i>
+              </div>
+              <div class="input__wrapper">
+                <input
+                  id="regNumInput"
+                  name="regNum"
+                  class="input"
+                  type="text"
+                  placeholder="Reg. Num."
+                  required
+                />
+                <i class="icons ri-id-card-line"></i>
+              </div>
+              <div class="input__wrapper">
+                <input
+                  name="phoneNumber"
+                  class="input"
+                  type="text"
+                  placeholder="Phone Number"
+                  required
+                />
+                <i class="icons ri-phone-line"></i>
+              </div>
+              <div class="input__wrapper">
+                <select name="holati" id="holati" required>
+                  <option value="">Holati</option>
+                  <option value="Active">Active</option>
+                  <option value="Akadem">Akadem</option>
+                  <option value="Tashlandi">Tashlandi</option>
+                </select>
+                <i class="icons ri-user-heart-line"></i>
+              </div>
+              <div class="input__wrapper">
+                <input
+                  name="gpa"
+                  class="input"
+                  type="number"
+                  step="0.01"
+                  min="0"
+                  max="4"
+                  placeholder="GPA"
+                  required
+                />
+                <i class="icons ri-graduation-cap-line"></i>
+              </div>
+              <div class="input__wrapper">
+                <select name="kurs" id="kurs" required>
+                  <option value="">Kurs</option>
+                  <option value="1">1-kurs</option>
+                  <option value="2">2-kurs</option>
+                  <option value="3">3-kurs</option>
+                  <option value="4">4-kurs</option>
+                </select>
+                <i class="icons ri-book-open-line"></i>
+              </div>
+              <button id="sbmtBtn">SUBMIT</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
